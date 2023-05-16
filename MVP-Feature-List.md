@@ -38,6 +38,6 @@ SoundForum, a Quora clone, is a website for users to discuss music related topic
 * Users can upload photos with their question to give more context.
 * Users can upload audio clips to give their question more context 
 
-## 7. Search
+## 7. Search (Bonus)
 
 * Users can search for questions in the top navigation bar
