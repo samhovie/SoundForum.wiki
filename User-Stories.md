@@ -72,3 +72,33 @@
   * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Delete" to permanently delete a Question I have posted.
       * So that when I realize I shouldn't have publicly asked something, I can easily remove it.
+
+## Comments
+
+### Create Comment
+
+* As a logged in user, I want to be able to post new Comments.
+  * When I'm on the `/question/:id` page:
+    * I can write and submit a new Comment.
+      * So that I can answer or comment on other musicians questions.
+
+### Viewing Comments
+
+* As a logged in user, I want to be able to view a selection of the most recent Comments for a question.
+  * When I'm on the `/question/:id` page:
+    * I can view the ten most recently posted Comments.
+      * So that I can read and interact with the comments of other musicians.
+
+### Updating Questions
+
+* As a logged in user, I want to be able to edit my Comment by clicking an Edit button associated with the Comment anywhere that Comment appears.
+  * When I'm on the, `/questions/:id` page:
+    * I can click "Edit" to make permanent changes to Comment I have posted.
+      * So that I can fix any errors I make in my Comment.
+
+### Deleting Questions
+
+* As a logged in user, I want to be able to delete my Comment by clicking a Delete button associated with the Comment anywhere that it appears.
+  * When I'm on the, `/questions/:id` page:
+    * I can click "Delete" to permanently delete a Comment I have posted.
+      * So that when I realize I shouldn't have publicly asked something, I can easily remove it.
