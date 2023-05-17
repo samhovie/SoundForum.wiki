@@ -89,7 +89,7 @@
     * I can view the ten most recently posted Comments.
       * So that I can read and interact with the comments of other musicians.
 
-### Updating Questions
+### Updating Comments
 
 * As a logged in user, I want to be able to edit my Comment by clicking an Edit button associated with the Comment anywhere that Comment appears.
   * When I'm on the, `/questions/:id` page:
