@@ -16,28 +16,9 @@ SoundForum, a Quora clone, is a website for users to discuss music related topic
 * Logged in users can edit and delete their own questions.
 * All users can view a sampling of the most recent questions.
 
-## 3. Comments
+## 3. Answers
 
-* Logged in users can post comments on questions.
-* Logged in users can edit and delete their own comments.
-* All users can view comments on questions.
+* Logged in users can post Answers on questions.
+* Logged in users can edit and delete their own Answers.
+* All users can view Answers on questions.
 
-## 4. Likes
-
-* Logged in users can like questions and comments.
-* Logged in users can remove their own like from questions and comments.
-* All users can see how many users have liked a question or comment.
-
-## 5. Topics
-
-* Logged in users can add topic tags to their questions.
-* All users can click on topics to view a list of recent questions that contain that topic.
-
-## 6. AWS Upload (Bonus)
-
-* Users can upload photos with their question to give more context.
-* Users can upload audio clips to give their question more context 
-
-## 7. Search (Bonus)
-
-* Users can search for questions in the top navigation bar
