@@ -54,9 +54,9 @@
     * I can view the ten most recently posted Questions.
       * So that I can read and interact with the questions of other musicians.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific Question and its associated Comments and Likes.
+* As a logged in _or_ logged out user, I want to be able to view a specific Question and its associated Answers.
   * When I'm on the `/questions/:id` page:
-    * I can view the content of the Question, as well as the associated Comments and Likes.
+    * I can view the content of the Question, as well as the associated Answers.
       * So that I can read and answer questions from my friends and other musicians.
 
 ### Updating Questions
@@ -73,32 +73,32 @@
     * I can click "Delete" to permanently delete a Question I have posted.
       * So that when I realize I shouldn't have publicly asked something, I can easily remove it.
 
-## Comments
+## Answers
 
-### Create Comment
+### Create Answer
 
-* As a logged in user, I want to be able to post new Comments.
+* As a logged in user, I want to be able to post new Answers.
   * When I'm on the `/question/:id` page:
-    * I can write and submit a new Comment.
-      * So that I can answer or comment on other musicians questions.
+    * I can write and submit a new Answer.
+      * So that I can answer other musicians questions.
 
-### Viewing Comments
+### Viewing Answers
 
-* As a logged in user, I want to be able to view a selection of the most recent Comments for a question.
+* As a logged in user, I want to be able to view a selection of the most recent Answers for a question.
   * When I'm on the `/question/:id` page:
-    * I can view the ten most recently posted Comments.
-      * So that I can read and interact with the comments of other musicians.
+    * I can view the ten most recently posted Answers.
+      * So that I can read and interact with the Answers of other musicians.
 
-### Updating Comments
+### Updating Answers
 
-* As a logged in user, I want to be able to edit my Comment by clicking an Edit button associated with the Comment anywhere that Comment appears.
+* As a logged in user, I want to be able to edit my Answer by clicking an Edit button associated with the Answer anywhere that Answer appears.
   * When I'm on the, `/questions/:id` page:
-    * I can click "Edit" to make permanent changes to Comment I have posted.
-      * So that I can fix any errors I make in my Comment.
+    * I can click "Edit" to make permanent changes to Answer I have posted.
+      * So that I can fix any errors I make in my Answer.
 
-### Deleting Questions
+### Deleting Answers
 
-* As a logged in user, I want to be able to delete my Comment by clicking a Delete button associated with the Comment anywhere that it appears.
+* As a logged in user, I want to be able to delete my Answer by clicking a Delete button associated with the Answer anywhere that it appears.
   * When I'm on the, `/questions/:id` page:
-    * I can click "Delete" to permanently delete a Comment I have posted.
+    * I can click "Delete" to permanently delete a Answer I have posted.
       * So that when I realize I shouldn't have publicly asked something, I can easily remove it.
