@@ -13,7 +13,7 @@
 # Questions - details
 <img width="1470" alt="Screenshot 2023-05-17 at 11 43 50 AM" src="https://github.com/samhovie/SoundForum/assets/33816775/cae67c7b-4462-4446-9558-0fef934c0345">
 
-# Comment - create
+# Answer - create
 <img width="1470" alt="Screenshot 2023-05-17 at 11 52 07 AM" src="https://github.com/samhovie/SoundForum/assets/33816775/44a0bfac-a4bc-48d3-b75f-8f6016e08181">
 
 # Question - card
